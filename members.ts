@@ -107,5 +107,11 @@ export type Member = {
         url: "https://daanaea.github.io",
         year: "2027",
         major: "Computer Science, Data Science",
-    }
+    },
+    {
+        name: "Luke Gonsalves",
+        url: "https://lukegonsalves.com",
+        year: "2027",
+        major: "Applied Mathematics",
+    },
   ];
