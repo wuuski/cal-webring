@@ -7,6 +7,12 @@ export type Member = {
   
   export const members: Member[] = [
     {
+	name: "Henry Ng",
+	url: "https://honeyberries.net",
+	year: "2029",
+	major: "Electrical Engineering and Computer Science",
+    },
+    {
         name: "Angela Wu",
         url: "https://angelawu.dev",
         year: "2028",
