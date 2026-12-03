@@ -114,4 +114,10 @@ export type Member = {
         year: "2027",
         major: "Applied Mathematics",
     },
+	{
+		name: "Henry Ng",
+		url: "https://honeyberries.net",
+		year: "2029",
+		major: "Electrical Engineering and Computer Science",
+    },
   ];
