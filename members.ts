@@ -123,7 +123,7 @@ export type Member = {
 	{
 		name: "Eric Gu",
 		url: "https://ericgu.org",
-		year: "2029",
+		year: "2028",
 		major: "Mechanical Engineering, Electrical Engineering and Computer Science",
     },
   ];
