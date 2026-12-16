@@ -120,4 +120,10 @@ export type Member = {
 		year: "2029",
 		major: "Electrical Engineering and Computer Science",
     },
+	{
+		name: "Eric Gu",
+		url: "https://ericgu.org",
+		year: "2029",
+		major: "Mechanical Engineering, Electrical Engineering and Computer Science",
+    },
   ];
