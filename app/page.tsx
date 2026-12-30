@@ -1,14 +1,21 @@
 import { members } from "../members";
 import RingGraph from "./RingGraph";
-import SceneBackground, { SceneGround } from "./SceneBackground";
 
 export default function HomePage() {
   return (
-    <main className="relative min-h-screen flex flex-col">
-      <SceneBackground />
-
-      <div className="relative flex-1 w-full max-w-4xl mx-auto px-8 pt-8 md:pt-0 pb-0">
+    <main>
+      <div className="relative max-w-4xl mx-auto p-8 min-h-screen">
       <div className="hidden md:block sticky top-0 z-20 pointer-events-none">
+  <div
+    className="absolute left-0 right-0 top-[220px] h-32 z-0"
+    style={{
+      background: "linear-gradient(to bottom, #fdf6e3 0%, transparent 100%)",
+    }}
+  />
+  <div
+    className="absolute left-0 right-0 top-0 h-[220px] z-0"
+    style={{ backgroundColor: "#fdf6e3" }}
+  />
   <img
     src="/gate.png"
     alt=""
@@ -86,28 +93,27 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="hidden lg:block fixed top-[54%] -translate-y-1/2 right-4 xl:right-8 w-[285px] xl:w-[320px] z-20">
+      <div className="hidden lg:block fixed top-90 right-10 w-[300px]">
         <RingGraph />
       </div>
 
-      <SceneGround>
-        <div
-          style={{
-            fontFamily: "monospace",
-            fontSize: "12px",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            gap: "8px",
-          }}
-        >
-          <a href="https://calwebring.com/prev?current=YOUR_URL_HERE">←</a>
-          <a href="https://calwebring.com">
-            <img src="https://calwebring.com/badge.png" width="36" />
-          </a>
-          <a href="https://calwebring.com/next?current=YOUR_URL_HERE">→</a>
-        </div>
-      </SceneGround>
+      <div
+        style={{
+          fontFamily: "monospace",
+          fontSize: "12px",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: "8px",
+        }}
+        className="mt-8 mb-16"
+      >
+        <a href="https://calwebring.com/prev?current=YOUR_URL_HERE">←</a>
+        <a href="https://calwebring.com">
+          <img src="https://calwebring.com/badge.png" width="36" />
+        </a>
+        <a href="https://calwebring.com/next?current=YOUR_URL_HERE">→</a>
+      </div>
     </main>
   );
 }

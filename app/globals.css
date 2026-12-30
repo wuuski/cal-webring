@@ -19,13 +19,9 @@
   }
 }
 
-html,
 body {
-  background-color: #cde6f7;
-  overscroll-behavior-y: none;
-}
-
-body {
+  background: var(--background);
+  background-color: #fdf6e3;
   color: #0d1b2a;
   font-family: Arial, Helvetica, sans-serif;
 }
