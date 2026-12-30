@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 860" preserveAspectRatio="xMinYMax meet" fill="none">
+  <!-- Background secondary tree -->
+  <g opacity="0.88">
+    <path
+      d="M196 818 C194 745, 198 675, 204 608 C206 588, 212 568, 219 548"
+      stroke="#8c6d52"
+      stroke-width="11"
+      stroke-linecap="round"
+    />
+    <path
+      d="M204 630 C218 614, 232 602, 246 592"
+      stroke="#8c6d52"
+      stroke-width="5.5"
+      stroke-linecap="round"
+    />
+    <path
+      d="M150 568 C134 542, 140 502, 165 486 C174 456, 208 442, 238 456 C264 446, 298 464, 304 494 C324 508, 326 544, 304 566 C290 584, 258 594, 224 590 C190 594, 160 586, 150 568 Z"
+      fill="#9dc694"
+      stroke="#4f7c4c"
+      stroke-width="2.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M228 586 C260 588, 288 578, 302 560 C316 542, 314 516, 298 504 C294 532, 270 566, 228 586 Z"
+      fill="#81b179"
+    />
+  </g>
+
+  <!-- Main left Berkeley oak tree -->
+  <g>
+    <path
+      d="M52 848 C56 742, 62 632, 68 510 C71 455, 76 418, 86 384"
+      stroke="#7b5c42"
+      stroke-width="22"
+      stroke-linecap="round"
+    />
+    <path
+      d="M60 842 C64 744, 69 638, 75 524"
+      stroke="#5e432d"
+      stroke-width="4.5"
+      stroke-linecap="round"
+      opacity="0.65"
+    />
+    <path
+      d="M66 560 C98 524, 134 496, 174 470"
+      stroke="#7b5c42"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+    <path
+      d="M68 470 C94 446, 120 424, 148 408"
+      stroke="#7b5c42"
+      stroke-width="7.5"
+      stroke-linecap="round"
+    />
+
+    <!-- Main canopy silhouette -->
+    <path
+      d="M-30 162 C12 128, 76 124, 120 152 C158 134, 214 148, 236 186 C272 196, 294 236, 280 278 C306 306, 298 358, 266 384 C274 420, 246 462, 206 468 C178 494, 126 500, 88 482 C52 504, -2 496, -30 468 Z"
+      fill="#84b57c"
+      stroke="#3f693e"
+      stroke-width="2.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Minimal 1-tone shading along lower-right curve -->
+    <path
+      d="M276 282 C298 310, 290 356, 260 380 C268 414, 242 454, 204 462 C176 486, 128 492, 92 476 C74 486, 52 489, 32 486 C92 472, 168 456, 214 416 C250 384, 268 334, 276 282 Z"
+      fill="#669b60"
+    />
+
+    <!-- Simple hand-drawn leaf cluster marks -->
+    <path
+      d="M96 244 C112 232, 136 234, 148 248"
+      stroke="#4b7b48"
+      stroke-width="2.4"
+      stroke-linecap="round"
+    />
+    <path
+      d="M174 316 C192 306, 214 310, 224 324"
+      stroke="#4b7b48"
+      stroke-width="2.4"
+      stroke-linecap="round"
+    />
+    <path
+      d="M44 358 C64 348, 88 352, 98 366"
+      stroke="#4b7b48"
+      stroke-width="2.4"
+      stroke-linecap="round"
+    />
+  </g>
+
+  <!-- Simple low bush at base -->
+  <g>
+    <path
+      d="M-16 838 C-4 794, 34 776, 70 788 C92 764, 136 768, 152 796 C176 798, 192 818, 186 842 L-16 842 Z"
+      fill="#91be87"
+      stroke="#467244"
+      stroke-width="2.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

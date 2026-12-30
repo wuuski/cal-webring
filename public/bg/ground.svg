@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMin slice" fill="none">
+  <defs>
+    <!-- Warm hand-drawn Sather Gate brick/terracotta plaza starting right at the top horizon line (connects directly to the bottom of the gate pillars) -->
+    <linearGradient id="groundFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eabfa0" />
+      <stop offset="45%" stop-color="#dfac89" />
+      <stop offset="100%" stop-color="#d29671" />
+    </linearGradient>
+  </defs>
+
+  <!-- Plaza fill starting right at the top edge -->
+  <path
+    d="M0 10 C320 4, 620 6, 800 5 C980 4, 1280 6, 1600 10 L1600 200 L0 200 Z"
+    fill="url(#groundFill)"
+  />
+
+  <!-- Crisp hand-drawn horizon / curb line connecting directly to the gate feet -->
+  <path
+    d="M0 10 C320 4, 620 6, 800 5 C980 4, 1280 6, 1600 10"
+    stroke="#9e6849"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+
+  <!-- Minimal hand-drawn Sather Gate plaza perspective lines -->
+  <g stroke="#a66f50" stroke-width="1.9" stroke-linecap="round" opacity="0.62">
+    <path d="M560 6 L410 200" />
+    <path d="M1040 6 L1190 200" />
+    <path d="M320 8 L95 200" />
+    <path d="M1280 8 L1505 200" />
+    <path d="M0 68 C420 63, 1180 63, 1600 68" opacity="0.6" />
+    <path d="M0 132 C440 128, 1160 128, 1600 132" opacity="0.52" />
+  </g>
+
+  <!-- Minimal flat shadow ovals under outer left & right trees -->
+  <ellipse cx="140" cy="82" rx="170" ry="20" fill="#b47a57" opacity="0.38" />
+  <ellipse cx="1460" cy="82" rx="170" ry="20" fill="#b47a57" opacity="0.38" />
+
+  <!-- Subtle hand-drawn brick accents near outer edges -->
+  <g stroke="#966143" stroke-width="1.8" stroke-linecap="round" opacity="0.55">
+    <path d="M188 98 L226 98" />
+    <path d="M254 156 L290 156" />
+    <path d="M1320 102 L1358 102" />
+    <path d="M1248 158 L1284 158" />
+  </g>
+</svg>
